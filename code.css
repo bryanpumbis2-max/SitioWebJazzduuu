@@ -1,0 +1,120 @@
+/* Importar fuente moderna */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #ede9fe, #f8f5ff);
+  text-align: center;
+  color: #333;
+}
+
+/* ================= HEADER ================= */
+
+header {
+  background: linear-gradient(135deg, #4c1d95, #7c3aed, #a855f7);
+  color: white;
+  padding: 60px 20px;
+  box-shadow: 0 8px 25px rgba(76, 29, 149, 0.35);
+}
+
+header h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+header p {
+  font-size: 1.2rem;
+  opacity: 0.95;
+}
+
+/* ================= TARJETA ================= */
+
+main {
+  width: 75%;
+  max-width: 900px;
+  background: white;
+  margin: 50px auto;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(124, 58, 237, 0.18);
+  transition: 0.4s;
+}
+
+main:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 45px rgba(124, 58, 237, 0.28);
+}
+
+/* ================= IMAGEN ================= */
+
+img {
+  width: 180px;
+  border-radius: 15px;
+  margin-bottom: 25px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  transition: 0.4s;
+}
+
+img:hover {
+  transform: scale(1.05);
+}
+
+/* ================= TITULOS ================= */
+
+h2 {
+  color: #4c1d95;
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+p {
+  color: #555;
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+/* ================= BOTON ================= */
+
+a {
+  display: inline-block;
+  margin-top: 30px;
+  text-decoration: none;
+  background: linear-gradient(135deg, #7c3aed, #a855f7);
+  color: white;
+  padding: 14px 35px;
+  border-radius: 50px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  transition: 0.3s;
+  box-shadow: 0 8px 20px rgba(124, 58, 237, 0.35);
+}
+
+a:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(124, 58, 237, 0.45);
+  background: linear-gradient(135deg, #5b21b6, #9333ea);
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 2.2rem;
+  }
+
+  main {
+    width: 90%;
+    padding: 25px;
+  }
+
+  img {
+    width: 150px;
+  }
+}
